@@ -14,7 +14,7 @@
   ],
   "scripts": {
     "start": "node ./dist/index.js",
-    "build": "tsc",
+    "build": "node scripts/relay-video.mjs && tsc",
     "dev": "nodemon --exec \"npm run build && npm start\" --ext ts",
     "prepublishOnly": "npm run build",
     "test": "node scripts/smoke-test.mjs"
